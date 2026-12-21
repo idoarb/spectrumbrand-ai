@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "events": {
+    "project.language_selected": {
+      "event_schema_version": 1,
+      "description": "The visitor switched the interface language.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "language": {
+            "enum": [
+              "he",
+              "en"
+            ],
+            "type": "string"
+          },
+          "screen": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "language",
+          "screen"
+        ],
+        "type": "object"
+      }
+    },
+    "project.post_copied": {
+      "event_schema_version": 1,
+      "description": "A generated post was copied to the clipboard.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "language": {
+            "enum": [
+              "he",
+              "en"
+            ],
+            "type": "string"
+          },
+          "platform": {
+            "enum": [
+              "linkedin",
+              "facebook"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "platform",
+          "language"
+        ],
+        "type": "object"
+      }
+    },
+    "project.posts_generated": {
+      "event_schema_version": 1,
+      "description": "Bilingual posts were generated successfully and shown.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "is_demo": {
+            "type": "boolean"
+          },
+          "language": {
+            "enum": [
+              "he",
+              "en"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "is_demo",
+          "language"
+        ],
+        "type": "object"
+      }
+    },
+    "project.wizard_completed": {
+      "event_schema_version": 1,
+      "description": "The visitor finished the 3-step wizard and asked for posts.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "role_count": {
+            "type": "integer"
+          },
+          "strength_count": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "strength_count",
+          "role_count"
+        ],
+        "type": "object"
+      }
+    }
+  }
+}
